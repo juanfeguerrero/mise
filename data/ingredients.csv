@@ -1,0 +1,9 @@
+key,name,category,density_g_per_ml,yield_factor,price,price_unit,scaling_strategy,scaling_exponent
+harina_trigo,Harina de trigo,secos,0.53,1.0,3500,kg,proportional,1.0
+agua,Agua,liquidos,1.0,1.0,0,l,proportional,1.0
+sal,Sal fina,sazon,1.20,1.0,1800,kg,sublinear,0.85
+levadura,Levadura seca,leudantes,0.70,1.0,28000,kg,sublinear,0.90
+aceite,Aceite vegetal,grasas,0.92,1.0,12000,l,proportional,1.0
+azucar,Azúcar,secos,0.85,1.0,4000,kg,proportional,1.0
+huevo,Huevo,proteina,,1.0,600,each,proportional,1.0
+queso_costeno,Queso costeño,lacteos,,0.95,18000,kg,proportional,1.0
